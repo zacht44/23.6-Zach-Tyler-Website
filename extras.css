@@ -1,0 +1,234 @@
+/* ============================================================
+   extras.css — stylesheet built from scratch for extras.html
+   No Bootstrap, no frameworks. Just my own styles.
+   ============================================================ */
+
+/* Custom background — soft warm gradient */
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #faf6f0 0%, #f0d8c5 100%);
+  background-attachment: fixed;
+  font-family: Georgia, 'Times New Roman', serif;
+  color: #2a2520;
+  line-height: 1.65;
+}
+
+/* Page wrapper — keeps content centered and readable */
+.page {
+  max-width: 740px;
+  margin: 0 auto;
+  padding: 56px 24px 64px;
+}
+
+/* ---- Header ---- */
+header {
+  margin-bottom: 36px;
+}
+
+h1 {
+  font-family: Georgia, serif;
+  font-size: 2.6em;
+  font-weight: bold;
+  color: #1c1b18;
+  margin: 0 0 8px;
+  line-height: 1.1;
+}
+
+.intro {
+  font-style: italic;
+  color: #5a544c;
+  font-size: 1.1em;
+  margin: 0 0 8px;
+}
+
+/* ---- Table of contents (uses on-page anchors) ---- */
+.toc {
+  background: #ffffff;
+  border-left: 4px solid #b3501f;
+  padding: 16px 24px;
+  margin: 28px 0 40px;
+  border-radius: 4px;
+  position: relative;
+}
+
+.toc-label {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.85em;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #8a877f;
+  margin: 0 0 8px;
+}
+
+.toc ul {
+  margin: 0;
+  padding-left: 22px;
+}
+
+.toc li {
+  margin-bottom: 4px;
+}
+
+.toc a {
+  color: #b3501f;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.toc a:hover {
+  text-decoration: underline;
+}
+
+/* ---- Content blocks (positioned & styled divs) ---- */
+.block {
+  background: rgba(255, 255, 255, 0.85);
+  padding: 28px 32px;
+  border-radius: 10px;
+  margin-bottom: 32px;
+  position: relative;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.block h2 {
+  font-family: Georgia, serif;
+  color: #b3501f;
+  font-size: 1.6em;
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+.block p {
+  color: #4a4843;
+  margin-top: 0;
+}
+
+/* ---- Image frame ---- */
+.image-frame {
+  margin: 24px auto 0;
+  max-width: 480px;
+  text-align: center;
+  position: relative;
+}
+
+.image-frame img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  display: block;
+}
+
+.image-caption {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.85em;
+  color: #8a877f;
+  margin-top: 8px;
+  font-style: italic;
+}
+
+/* ---- Video frame (16:9 responsive) ---- */
+.video-frame {
+  position: relative;
+  padding-bottom: 56.25%;
+  height: 0;
+  overflow: hidden;
+  border-radius: 8px;
+  margin-top: 16px;
+  background: #1c1b18;
+}
+
+.video-frame iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* ---- Tableau frame ---- */
+.tableau-frame {
+  margin-top: 16px;
+  background: #ffffff;
+  padding: 8px;
+  border-radius: 8px;
+  position: relative;
+  min-height: 600px;
+  border: 1px solid #e3ddd2;
+}
+
+.tableau-frame iframe {
+  width: 100%;
+  height: 600px;
+  border: 0;
+  display: block;
+}
+
+/* ---- Lifts list (ol > li > ul) ---- */
+ol.lifts {
+  padding-left: 24px;
+  margin: 16px 0 0;
+}
+
+ol.lifts > li {
+  margin-bottom: 18px;
+  color: #1c1b18;
+}
+
+ol.lifts strong {
+  font-size: 1.1em;
+  color: #1c1b18;
+}
+
+ol.lifts ul {
+  margin: 6px 0 0;
+  padding-left: 20px;
+}
+
+ol.lifts ul li {
+  color: #4a4843;
+  margin-bottom: 4px;
+  font-size: 0.97em;
+}
+
+/* ---- Links ---- */
+a {
+  color: #b3501f;
+}
+
+a:hover {
+  color: #9a4319;
+}
+
+/* ---- Footer ---- */
+footer {
+  text-align: center;
+  padding: 32px 0 0;
+  color: #5a544c;
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+  margin-top: 32px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.95em;
+}
+
+footer p {
+  margin: 6px 0;
+}
+
+footer a {
+  font-weight: bold;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* ---- Mobile ---- */
+@media (max-width: 600px) {
+  .page { padding: 32px 18px; }
+  h1 { font-size: 2em; }
+  .block { padding: 20px 22px; }
+  .block h2 { font-size: 1.35em; }
+}

@@ -1,0 +1,433 @@
+/* ==========================================================
+   Custom styles for Zach Tyler's site
+   These overwrite the default Bootstrap theme.
+   ========================================================== */
+
+:root {
+  /* Custom warm/earthy palette */
+  --warm-bg:        #f6f3ee;
+  --warm-elev:      #ffffff;
+  --warm-rule:      #e3ddd2;
+  --warm-ink:       #1c1b18;
+  --warm-soft:      #4a4843;
+  --warm-muted:     #8a877f;
+  --warm-accent:    #b3501f;
+  --warm-accent-hi: #9a4319;
+  --warm-accent-soft: #f0d8c5;
+
+  /* Override Bootstrap's primary color with our accent */
+  --bs-primary:     #b3501f;
+  --bs-primary-rgb: 179, 80, 31;
+}
+
+/* ---------- Base ---------- */
+body {
+  background: var(--warm-bg);
+  color: var(--warm-ink);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 17px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Fraunces', Georgia, serif;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  color: var(--warm-ink);
+}
+
+p { color: var(--warm-soft); margin-bottom: 1rem; }
+p.lead { color: var(--warm-ink); font-size: 1.18rem; }
+
+a { color: var(--warm-accent); text-decoration: none; }
+a:hover { color: var(--warm-accent-hi); }
+
+.text-primary { color: var(--warm-accent) !important; }
+
+.btn-primary {
+  background-color: var(--warm-accent);
+  border-color: var(--warm-accent);
+}
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: var(--warm-accent-hi) !important;
+  border-color: var(--warm-accent-hi) !important;
+}
+
+.subheading {
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--warm-muted);
+}
+
+hr { border-color: var(--warm-rule); opacity: 1; }
+
+/* ---------- Sidebar / Navbar ---------- */
+#sideNav {
+  background-color: var(--warm-ink) !important;
+  padding: 1rem 1.25rem;
+}
+
+#sideNav .navbar-brand {
+  color: white;
+  font-family: 'Fraunces', serif;
+  font-weight: 600;
+  font-size: 1.2rem;
+}
+
+.profile-circle {
+  width: 9rem;
+  height: 9rem;
+  border-radius: 50%;
+  background: var(--warm-accent-soft);
+  color: var(--warm-accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Fraunces', serif;
+  font-size: 3.2rem;
+  font-weight: 500;
+  border: 3px solid var(--warm-accent);
+}
+
+.profile-name {
+  font-family: 'Fraunces', serif;
+  font-size: 1.35rem;
+  font-weight: 500;
+  color: white;
+  line-height: 1.1;
+}
+
+.profile-tag {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.8rem;
+  color: rgba(255,255,255,0.55);
+  margin-top: 0.25rem;
+}
+
+#sideNav .nav-link {
+  color: rgba(255,255,255,0.7) !important;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-weight: 600;
+  padding: 0.6rem 0;
+}
+
+#sideNav .nav-link:hover { color: var(--warm-accent-soft) !important; }
+
+#sideNav .navbar-toggler {
+  border-color: rgba(255,255,255,0.3);
+}
+
+/* Sidebar layout on large screens */
+@media (min-width: 992px) {
+  #sideNav {
+    width: 17rem;
+    height: 100vh;
+    flex-direction: column;
+    align-items: stretch;
+  }
+  #sideNav .navbar-collapse {
+    display: flex !important;
+    align-items: flex-start;
+    flex-grow: 0;
+    width: 100%;
+    margin-top: 1.5rem;
+  }
+  #sideNav .navbar-nav {
+    flex-direction: column !important;
+    width: 100%;
+  }
+  #sideNav .nav-item .nav-link {
+    text-align: center;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+  }
+  #main-content { padding-left: 17rem !important; }
+  .site-footer { padding-left: 17rem !important; }
+}
+
+/* ---------- Sections ---------- */
+.resume-section {
+  padding: 4rem 1.5rem;
+  border-bottom: 1px solid var(--warm-rule);
+}
+
+.resume-section:nth-of-type(even) {
+  background-color: var(--warm-elev);
+}
+
+.resume-section-content {
+  max-width: 60rem;
+}
+
+@media (min-width: 992px) {
+  .resume-section {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 5rem 4rem !important;
+  }
+}
+
+/* ---------- About / hero ---------- */
+#about h1 {
+  font-size: clamp(2.5rem, 5vw, 3.8rem);
+  line-height: 1.05;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+}
+
+.hero-photo {
+  width: 100%;
+  max-height: 280px;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--warm-rule);
+}
+
+.hero-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.social-icons {
+  display: flex;
+  gap: 12px;
+}
+
+.social-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--warm-ink);
+  color: white !important;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  transition: background 0.15s ease;
+  border: none;
+}
+
+.social-icon:hover { background: var(--warm-accent); color: white !important; }
+
+/* ---------- Cards ---------- */
+.card {
+  background: var(--warm-elev) !important;
+  border: 1px solid var(--warm-rule) !important;
+  border-radius: 12px !important;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.06);
+}
+
+.card-icon {
+  font-size: 1.8rem;
+  color: var(--warm-accent);
+  display: block;
+  margin-bottom: 0.6rem;
+}
+
+.card-title {
+  font-family: 'Fraunces', serif;
+  font-weight: 500;
+  margin-bottom: 0.4rem;
+  color: var(--warm-ink);
+}
+
+.contact-value {
+  color: var(--warm-ink) !important;
+  font-size: 1rem;
+}
+
+.contact-value:hover { color: var(--warm-accent) !important; }
+
+/* ---------- Table ---------- */
+.table {
+  background: var(--warm-elev);
+  border: 1px solid var(--warm-rule);
+  border-radius: 10px;
+  overflow: hidden;
+  --bs-table-hover-bg: rgba(179, 80, 31, 0.05);
+  margin-bottom: 0;
+}
+
+.table thead th {
+  background: var(--warm-accent-soft);
+  color: var(--warm-ink);
+  text-transform: uppercase;
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  font-weight: 600;
+  border-bottom: 1px solid var(--warm-rule);
+  padding: 0.85rem 1rem;
+}
+
+.table tbody td {
+  padding: 0.85rem 1rem;
+  border-color: var(--warm-rule);
+  color: var(--warm-soft);
+}
+
+.bg-primary-soft {
+  background: var(--warm-accent-soft) !important;
+  color: var(--warm-accent) !important;
+  font-weight: 500;
+}
+
+/* ---------- List group ---------- */
+.list-group-item {
+  background: transparent;
+  border-color: var(--warm-rule);
+  padding: 0.8rem 0;
+  color: var(--warm-soft);
+}
+
+.list-group-item strong { color: var(--warm-ink); }
+
+/* ---------- Blockquote ---------- */
+.blockquote-warm {
+  margin: 0;
+  padding: 1.1rem 1.4rem;
+  border-left: 3px solid var(--warm-accent);
+  background: var(--warm-elev);
+  font-family: 'Fraunces', serif;
+  font-style: italic;
+  font-size: 1.1rem;
+  color: var(--warm-ink);
+  border-radius: 0 8px 8px 0;
+}
+
+/* ---------- Form ---------- */
+.form-control,
+.form-select {
+  background: var(--warm-bg);
+  border: 1px solid var(--warm-rule);
+  color: var(--warm-ink);
+  padding: 0.65rem 0.85rem;
+}
+
+.form-control:focus,
+.form-select:focus {
+  background: white;
+  border-color: var(--warm-accent);
+  box-shadow: 0 0 0 0.18rem rgba(179, 80, 31, 0.15);
+}
+
+.form-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--warm-ink);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 0.35rem;
+}
+
+.form-check-input:checked {
+  background-color: var(--warm-accent);
+  border-color: var(--warm-accent);
+}
+
+.form-check-label { color: var(--warm-soft); }
+
+legend {
+  font-family: 'Fraunces', serif;
+  color: var(--warm-ink);
+}
+
+/* ---------- Footer ---------- */
+.site-footer {
+  background: var(--warm-ink);
+  color: rgba(255,255,255,0.6);
+  border-top: none;
+}
+
+.site-footer a { color: var(--warm-accent-soft); }
+.site-footer a:hover { color: white; }
+
+/* ---------- Resume section ---------- */
+.resume-heading {
+  font-family: 'Fraunces', serif;
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--warm-accent);
+  margin: 1.5rem 0 1rem;
+}
+
+.resume-entry {
+  margin-bottom: 1.25rem;
+}
+
+.resume-meta {
+  border-left: 2px solid var(--warm-accent-soft);
+  padding-left: 1rem;
+}
+
+@media (max-width: 767.98px) {
+  .resume-meta {
+    border-left: none;
+    padding-left: 0;
+    margin-bottom: 0.5rem;
+  }
+}
+
+.resume-date {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--warm-accent);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.resume-place {
+  font-size: 0.85rem;
+  color: var(--warm-muted);
+}
+
+.resume-role {
+  font-family: 'Fraunces', serif;
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: var(--warm-ink);
+  margin: 0;
+}
+
+.resume-org {
+  color: var(--warm-soft);
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+}
+
+.resume-bullets {
+  padding-left: 1.1rem;
+  margin: 0;
+  color: var(--warm-soft);
+}
+
+.resume-bullets li { margin-bottom: 0.3rem; }
+
+.resume-divider {
+  border-color: var(--warm-rule);
+  opacity: 1;
+  margin: 1.5rem 0;
+}
+
+/* ---------- Mobile tweaks ---------- */
+@media (max-width: 991.98px) {
+  #sideNav .navbar-brand { font-size: 1.1rem; }
+  .resume-section { padding: 3rem 1.25rem; }
+  #about h1 { font-size: 2.4rem; }
+}

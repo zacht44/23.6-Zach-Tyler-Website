@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <!-- Sky gradient: dawn / dusk over the mountains -->
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"  stop-color="#3d4a5e"/>
+      <stop offset="35%" stop-color="#6c6a7a"/>
+      <stop offset="65%" stop-color="#d8a685"/>
+      <stop offset="85%" stop-color="#f0d8c5"/>
+      <stop offset="100%" stop-color="#f6e6d4"/>
+    </linearGradient>
+
+    <!-- Sun glow -->
+    <radialGradient id="sun" cx="0.65" cy="0.78" r="0.35">
+      <stop offset="0%"  stop-color="#fff1d8" stop-opacity="0.95"/>
+      <stop offset="35%" stop-color="#ffcf9a" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#ffcf9a" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Far mountain wash -->
+    <linearGradient id="m1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"  stop-color="#8a8290"/>
+      <stop offset="100%" stop-color="#a89a98"/>
+    </linearGradient>
+
+    <!-- Mid mountain wash -->
+    <linearGradient id="m2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"  stop-color="#5d5560"/>
+      <stop offset="100%" stop-color="#7a6b6a"/>
+    </linearGradient>
+
+    <!-- Near mountain wash -->
+    <linearGradient id="m3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"  stop-color="#322a2a"/>
+      <stop offset="100%" stop-color="#4a3e38"/>
+    </linearGradient>
+
+    <!-- Foreground hill -->
+    <linearGradient id="m4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"  stop-color="#1c1b18"/>
+      <stop offset="100%" stop-color="#2a2520"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Sky -->
+  <rect width="1600" height="600" fill="url(#sky)"/>
+
+  <!-- Sun glow -->
+  <rect width="1600" height="600" fill="url(#sun)"/>
+
+  <!-- Far mountain ridge -->
+  <path d="M0,420
+           L80,360 L180,395 L260,330 L340,380 L430,320 L530,370
+           L640,310 L740,365 L850,300 L960,355 L1080,315
+           L1200,360 L1320,305 L1440,355 L1600,320 L1600,600 L0,600 Z"
+        fill="url(#m1)" opacity="0.85"/>
+
+  <!-- Mid mountain ridge -->
+  <path d="M0,470
+           L70,410 L160,440 L250,380 L350,425 L450,370 L560,420
+           L670,360 L780,415 L900,355 L1020,410 L1140,365
+           L1260,415 L1380,360 L1500,410 L1600,375 L1600,600 L0,600 Z"
+        fill="url(#m2)"/>
+
+  <!-- Near mountain ridge -->
+  <path d="M0,520
+           L100,460 L200,490 L310,440 L420,485 L530,430 L650,480
+           L770,425 L890,475 L1010,420 L1130,470 L1250,420
+           L1380,475 L1500,425 L1600,470 L1600,600 L0,600 Z"
+        fill="url(#m3)"/>
+
+  <!-- Foreground hill -->
+  <path d="M0,560
+           L150,535 L320,555 L500,530 L700,555 L900,535 L1100,560
+           L1300,540 L1500,558 L1600,545 L1600,600 L0,600 Z"
+        fill="url(#m4)"/>
+</svg>

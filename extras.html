@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Extras — Zach Tyler</title>
+
+  <!-- My own stylesheet, written from scratch -->
+  <link rel="stylesheet" href="extras.css">
+</head>
+<body>
+
+  <div class="page">
+
+    <!-- ========== Header ========== -->
+    <header id="top">
+      <h1>Behind the scenes</h1>
+      <p class="intro">A more personal page about how I train and what I'm into &mdash; the stuff I actually nerd out about.</p>
+
+      <!-- Table of contents — these are on-page anchor links -->
+      <div class="toc">
+        <p class="toc-label">Jump to a section</p>
+        <ul>
+          <li><a href="#lifts">My top three lifts</a></li>
+          <li><a href="#image">A look at the gear</a></li>
+          <li><a href="#video">A video worth watching</a></li>
+          <li><a href="#data">Some interactive data</a></li>
+          <li><a href="index.html">&larr; Back to my main site</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <!-- ========== Lifts (UL nested inside OL) ========== -->
+    <div class="block" id="lifts">
+      <h2>My top three lifts</h2>
+      <p>Three compound lifts I focus most of my time on, and the cues I personally repeat to myself every single set:</p>
+
+      <ol class="lifts">
+        <li>
+          <strong>Back squat</strong>
+          <ul>
+            <li>Brace the core hard before unracking the bar.</li>
+            <li>Drive the knees out so they track over the toes.</li>
+            <li>Hit full depth &mdash; no half reps.</li>
+          </ul>
+        </li>
+        <li>
+          <strong>Deadlift</strong>
+          <ul>
+            <li>Hips back, weight in the heels.</li>
+            <li>Neutral spine and a proud chest off the floor.</li>
+            <li>Drive the floor away with your feet, don't yank with your back.</li>
+          </ul>
+        </li>
+        <li>
+          <strong>Bench press</strong>
+          <ul>
+            <li>Shoulder blades retracted and tucked into the bench.</li>
+            <li>Use leg drive &mdash; it matters more than people think.</li>
+            <li>Control the descent, don't bounce the bar off your chest.</li>
+          </ul>
+        </li>
+      </ol>
+    </div>
+
+    <!-- ========== Custom image (not from a Bootstrap theme) ========== -->
+    <div class="block" id="image">
+      <h2>A look at the gear</h2>
+      <p>Nothing fancy &mdash; just a barbell, plates, and a willingness to show up.</p>
+
+      <div class="image-frame">
+        <img src="training.svg" alt="Illustration of a loaded barbell with three plates on each side">
+        <p class="image-caption">A standard 45 lb bar loaded up. Drawn by hand.</p>
+      </div>
+    </div>
+
+    <!-- ========== Embedded YouTube video ========== -->
+    <div class="block" id="video">
+      <h2>A video worth watching</h2>
+      <p>For fun &mdash; this is the very first video ever uploaded to YouTube. It's only 19 seconds long.</p>
+
+      <!--
+        SWAP THIS VIDEO IF YOU WANT:
+        1. Find a YouTube video you like (something fitness, soccer, skiing, whatever)
+        2. Click "Share" → "Embed"
+        3. Copy the iframe code and paste it in place of this iframe
+        OR just change the part after "embed/" below to a different video ID
+        (the part after "v=" in any YouTube URL).
+      -->
+      <div class="video-frame">
+        <iframe
+          src="https://www.youtube.com/embed/jNQXAC9IVRw"
+          title="YouTube video"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </div>
+
+    <!-- ========== Tableau embed ========== -->
+    <div class="block" id="data">
+      <h2>Some interactive data</h2>
+      <p>An interactive Tableau Public dashboard &mdash; click around, hover the bars, change the filters.</p>
+
+      <!--
+        TO SWAP THIS DASHBOARD WITH ONE YOU PICK:
+        1. Go to https://public.tableau.com/app/discover and open a dashboard you like.
+        2. Click the "Share" icon (bottom-right of the viz) and click "Embed Code".
+        3. Copy the entire snippet (it starts with <div class='tableauPlaceholder'...>).
+        4. In this file, replace EVERYTHING between the opening and closing
+           <div class="tableau-frame"> tags with what you copied.
+        Quicker way: in the URL below, change "RegionalSampleWorkbook/Storms"
+        to the path from any Tableau Public dashboard URL
+        (the bit after /views/ and before any ?).
+      -->
+      <div class="tableau-frame">
+        <div class='tableauPlaceholder' id='viz_zach' style='width:100%; height:600px;'>
+          <object class='tableauViz' width='100%' height='600' style='display:none;'>
+            <param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' />
+            <param name='embed_code_version' value='3' />
+            <param name='site_root' value='' />
+            <param name='name' value='RegionalSampleWorkbook/Storms' />
+            <param name='tabs' value='no' />
+            <param name='toolbar' value='yes' />
+            <param name='animate_transition' value='yes' />
+            <param name='display_static_image' value='yes' />
+            <param name='display_spinner' value='yes' />
+            <param name='display_overlay' value='yes' />
+            <param name='display_count' value='yes' />
+            <param name='language' value='en-US' />
+          </object>
+        </div>
+        <script type='text/javascript' src='https://public.tableau.com/javascripts/api/viz_v1.js'></script>
+      </div>
+    </div>
+
+    <!-- ========== Footer ========== -->
+    <footer>
+      <p><a href="#top">&uarr; Back to top</a></p>
+      <p>&larr; <a href="index.html">Back to my main site</a></p>
+      <p style="color:#8a877f; font-size:0.85em; margin-top:14px;">&copy; 2026 Zach Tyler &middot; Built from scratch</p>
+    </footer>
+
+  </div>
+
+</body>
+</html>
